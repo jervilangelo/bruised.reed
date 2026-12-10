@@ -40,6 +40,10 @@ Read **[docs/MASTER_BLUEPRINT.md](docs/MASTER_BLUEPRINT.md)** for the developmen
 - Make prices, lead times and order policies transparent.
 - Do not process live payments before required registration, policies and payment tests are complete.
 
+## Brand identity (draft)
+
+The logo system is in [`assets/branding/`](assets/branding/) and the rules are in [docs/BRAND_GUIDELINES.md](docs/BRAND_GUIDELINES.md). The current emblem (revision 2) shows Christian from *The Pilgrim's Progress* climbing the Hill Difficulty, drawn as engraved line art inside the arched niche. Revision 1 is archived in `assets/branding/archive/`. The identity still needs owner approval and name clearance.
+
 ## Current task
 
 **Phase 0:** create and approve the logo system, visual identity, brand guide, packaging mockups and name/domain clearance record before advancing.
