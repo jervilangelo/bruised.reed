@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/branding/png/bruisedreed-primary-color-on-parchment-2400w.png" alt="bruised.reed — Art &amp; Heritage logo: Christian from The Pilgrim's Progress climbing the Hill Difficulty inside an arched niche" width="360">
+</p>
+
 # bruised.reed
 
 *Earthly Beauty. Eternal Truth.* **(proposed tagline)**
@@ -42,8 +46,26 @@ Read **[docs/MASTER_BLUEPRINT.md](docs/MASTER_BLUEPRINT.md)** for the developmen
 
 ## Brand identity (draft)
 
-The logo system is in [`assets/branding/`](assets/branding/) and the rules are in [docs/BRAND_GUIDELINES.md](docs/BRAND_GUIDELINES.md). The current emblem (revision 2) shows Christian from *The Pilgrim's Progress* climbing the Hill Difficulty, drawn as engraved line art inside the arched niche. Revision 1 is archived in `assets/branding/archive/`. The identity still needs owner approval and name clearance.
+The emblem shows **Christian from John Bunyan's *The Pilgrim's Progress* climbing the Hill Difficulty**. He carries his burden, leans on his staff, holds the Book, and climbs a steep path toward a small light at the summit. It is drawn in engraving-style line art inside an arched niche. The emblem is set with the lowercase serif wordmark **bruised.reed**, whose period is an engraver's lozenge, and the descriptor **ART & HERITAGE**.
+
+| | |
+|---|---|
+| **Guidelines** | [docs/BRAND_GUIDELINES.md](docs/BRAND_GUIDELINES.md): story, colours, typography, clear space, minimum sizes, usage rules |
+| **Logo files** | [`assets/branding/svg/`](assets/branding/svg/) holds layered SVG masters and [`svg/outlined/`](assets/branding/svg/outlined/) holds print-ready outlines. Lockups: primary, secondary stacked, horizontal, emblem, small mark, wordmark. Colourways: colour, charcoal, reversed, black, white |
+| **PNG exports** | [`assets/branding/png/`](assets/branding/png/): transparent PNGs 2400 px wide, plus an [overview board](assets/branding/png/bruisedreed-r2-overview.png) |
+| **Web icons** | [`assets/branding/favicon/`](assets/branding/favicon/): `favicon.ico`/`.svg`, touch and PWA icons, `site.webmanifest`, `head-snippet.html` |
+| **Animation** | [`assets/branding/animation/bruisedreed-logo-intro.svg`](assets/branding/animation/bruisedreed-logo-intro.svg): about 4 s, plays once (arch draws, path climbs, Christian appears, wordmark and descriptor fade in); respects `prefers-reduced-motion` |
+| **Source** | [`assets/branding/source/`](assets/branding/source/): generator scripts and OFL fonts (Cormorant Garamond, EB Garamond) to rebuild every asset |
+
+**Palette:** Parchment `#EAE4D7` · Charcoal `#292822` · Antique Gold `#99815B` · Deep Olive `#454B39` · Oxblood `#592E32`
+
+Revision 1 (the *Voyage of Life* skiff) is archived in [`assets/branding/archive/`](assets/branding/archive/). The identity is a **draft pending owner approval and name/trademark clearance**.
 
 ## Current task
 
 **Phase 0:** create and approve the logo system, visual identity, brand guide, packaging mockups and name/domain clearance record before advancing.
+
+- [x] Logo system draft (revision 2), brand guidelines, web icons and intro animation
+- [ ] Owner approval of the logo direction
+- [ ] Packaging, postcard and painting-label mockups
+- [ ] Name/domain/trademark clearance record
